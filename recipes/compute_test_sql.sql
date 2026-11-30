@@ -1,0 +1,2 @@
+SELECT *
+  FROM `GIT_MERGE_ISSUE_test_copy`
