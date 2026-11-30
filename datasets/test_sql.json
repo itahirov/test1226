@@ -63,7 +63,9 @@
     "numPartitions": -1
   },
   "schema": {
-    "columns": [],
+    "columns": [
+      {"name":"new_column_0","type":"string","originalType":"VARCHAR","maxLength":500}
+    ],
     "userModified": true
   },
   "typeSystemVersion": "V2",
